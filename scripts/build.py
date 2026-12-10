@@ -1,6 +1,7 @@
 """Copy only public website assets into dist for static hosting."""
 from pathlib import Path
 import shutil
+from public_content import prepare
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "dist"
@@ -23,6 +24,7 @@ def build():
     for name in DIRECTORIES:
         shutil.copytree(ROOT / name, OUT / name,
                         ignore=shutil.ignore_patterns(".*", "__pycache__", "*.pyc"))
+    prepare(OUT)
     print(f"Built {sum(p.is_file() for p in OUT.rglob('*'))} public files in dist/")
 
 
