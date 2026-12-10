@@ -1,14 +1,37 @@
 # Mina Play Lab — public browser edition
 
-Four modules for free GitHub Pages hosting: Mina Market, Mina Avatar Creator, Root Word Quest, and Spelling Bee.
+A static learning website with vocabulary, spelling, science, social studies, creative activities, and curriculum resource indexes.
 
 Open `index.html` over HTTP/HTTPS. No server installation or account is needed. Vocabulary edits are stored in IndexedDB. Game and spelling progress use browser storage. Each browser has independent data; clearing website data removes it. Use the Backups page to transfer or preserve data. Personal home-server records, credentials, uploads, and database files are not included.
 
 External fonts, Tailwind CSS, and dictionary lookups depend on third-party services and internet access. Device speech depends on browser support.
 
-## Publish
+## Build and preview
 
-GitHub repository Settings → Pages → Deploy from a branch → `main` / root. `.nojekyll` keeps this a plain static site. All paths work under a repository subdirectory.
+Requires Python 3; no third-party packages or backend are needed.
+
+```sh
+python scripts/build.py
+python -m http.server 8000 --directory dist
+```
+
+Open `http://localhost:8000`. The build copies an explicit selection of public assets into `dist/`; Git metadata, developer documentation, and scripts are not published.
+
+## Deploy to Cloudflare Pages from GitHub
+
+1. Sign in to Cloudflare and open **Workers & Pages**. Choose the option to create a **Pages** project and import an existing Git repository. Interface wording may vary.
+2. Authorize Cloudflare to access only the intended repository: `cppiod/minaplaylab-public`.
+3. Select production branch `main`, framework preset **None**, build command `python3 scripts/build.py`, and build output directory `dist`. Leave the root directory at the repository root.
+4. Deploy and test the returned `pages.dev` address, including games, quizzes, and browser backups.
+5. Add a custom domain through the project's custom-domain settings when ready. Follow Cloudflare's displayed DNS instructions for that domain.
+
+Cloudflare builds the committed GitHub version. Local changes must be committed and pushed before they can appear in a deployment. Subsequent pushes to `main` trigger deployment automatically when Git integration is enabled.
+
+The existing repository is public; publishing a site does not require making source code public. Changing repository visibility is a separate owner decision.
+
+## Before advertising
+
+No advertising or analytics integration is added by this hosting preparation. Before applying for AdSense, review educational accuracy and content rights, prepare accurate privacy and contact information, and configure Google's current requirements for child-directed content and the regions served. External resource indexes should support substantial original learning content. Hosting readiness does not establish AdSense eligibility or guarantee approval.
 
 The self-hosted family app is maintained separately. This repository contains only the selected public browser edition and has no family account system or shared database.
 
