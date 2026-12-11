@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "dist"
 DIRECTORIES = (
     "curriculum", "explorers-quiz", "explorers-quiz-2", "shared",
-    "spelling-bee", "vocab-memory-game", "watery-planet-quiz",
+    "spelling-bee", "vocab-memory-game", "watery-planet-quiz", "luban-lock",
 )
 FILES = ("index.html", "avatarCreator.html", "backups.html", "minaMarket.html", "config.json")
 
