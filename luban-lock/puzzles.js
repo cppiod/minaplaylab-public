@@ -381,19 +381,19 @@ window.LUBAN_PUZZLES = [
     "pieces": 6,
     "frames": 8,
     "description": "Six differently notched rods make a classic burr.",
-    "hint": "The last bar has to rotate before the cross opens.",
+    "hint": "Find the solid, unnotched F locking bar. Compare all six notch shapes with the illustrated video variant first.",
     "steps": [
-      "Match the final cross to figure 8, then reverse the final rotation shown in figure 7.",
-      "Remove the last-added F and E pieces by reversing figures 6 and 5, keeping the notches aligned.",
-      "Continue through figures 4–1 to remove D, C and B from A. This is the booklet’s version; other six-bar locks can use different notches."
+      "Withdraw solid F along its long axis while supporting the other five bars.",
+      "Lift brown C by one grid unit, then slide it along A’s direction. Use the guide’s arrows; do not pull it along its own long axis.",
+      "Remove E, then D, then B from A using the disassembly section. The finished check shows all six parts separated. These directions apply to the notch pattern in the new guide."
     ],
     "page": 5,
     "quadrant": 2,
-    "video": "https://www.bilibili.com/video/BV1CYvbeiEdS/",
+    "video": "https://www.bilibili.com/video/BV1P5411H7bm/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2407.aspx",
     "image": "assets/lock-2407.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835656452992155.jpg",
-    "guide": "assets/guide-2407.jpg"
+    "guide": "/luban-lock/six-bar-guide/"
   },
   {
     "id": "2402",
