@@ -139,19 +139,19 @@
     "pieces": 3,
     "frames": 4,
     "description": "Two slotted panels are captured by a surrounding frame.",
-    "hint": "The final figure shows a rotate-and-jiggle movement.",
+    "hint": "Keep C as one joined frame. Gently turn it to find clearance before lifting the second bar out of the central notch.",
     "steps": [
-      "Start with figure 4. Gently reverse the illustrated rotation of the frame C to find its loose orientation.",
-      "Slide C back along the route shown in figure 3 once its opening lines up with the crossed panels.",
-      "Separate A and B by reversing figures 2 and 1. If nothing aligns, return to figure 4 rather than forcing the frame."
+      "Support both notched bars. Turn the joined C frame gently to find a clearance position; do not force a fixed angle.",
+      "Lift or gently tilt B just enough to disengage its central notch, then withdraw it through the same pair of windows. Match any locating pins to your actual model.",
+      "Withdraw A along its own length. Keep the entire C frame and any small pins intact. Follow the illustrated disassembly section."
     ],
     "page": 2,
     "quadrant": 3,
-    "video": "https://www.bilibili.com/video/BV1CvvbeNEFi/",
+    "video": "https://www.bilibili.com/video/BV12k4y1m7NM/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2415.aspx",
     "image": "assets/lock-2415.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835533723112731.jpg",
-    "guide": "assets/guide-2415.jpg"
+    "guide": "/luban-lock/walled-city-guide/"
   },
   {
     "id": "2416",
