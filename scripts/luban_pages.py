@@ -1,0 +1,50 @@
+"""Generate accessible static chapters for the documented Luban collection."""
+from pathlib import Path
+import json,re
+from html import escape as e
+
+ORDER=[('2401',1,'先练习三个方向与最后落位。'),('2415',1,'三件结构，先观察外框与槽口。'),('2409',1,'三件结构，需要留意转动方向。'),('2407',2,'六根槽型不同，练习认件与顺序。'),('2402',2,'观察六片的转角与相互约束。'),('2421',2,'先组合两组三件，再合拢。'),('2398',2,'六件球壳，需要对齐曲面。'),('2404',2,'六件球体，留意交叉方向。'),('2406',2,'六片围合，注意内部小球。'),('2413',2,'六件相连，需要多步调整。'),('2412',3,'九件嵌套，先分清内外层。'),('2400',3,'九根交错，按层记录顺序。'),('2403',3,'直杆与花瓣件混合，注意方向。'),('2419',3,'十二件方形结构，内部通道隐藏。'),('2411',3,'十二件曲面结构，容易混淆方向。'),('2418',3,'十二件桶形结构，需要保持框架。'),('2414',3,'十二件异形外壳，注意内部滑动件。'),('2408',3,'十二件球体，需要辨认不同曲面与骨架。'),('2405',4,'笼架与小球结合，需要追踪内部空间。'),('2417',4,'内部藏件与外笼结合，需要分阶段拆装。'),('2399',4,'十二根形成多层窗口，顺序较长。'),('2416',4,'十五根多层交错，重复件多。'),('2410',4,'十九件核心结构，认件与空间关系更复杂。'),('2420',4,'二十四根密集交错，需要逐层管理部件。')]
+LEVEL={1:'入门 / Beginner',2:'基础挑战 / Developing',3:'进阶 / Intermediate',4:'高阶 / Advanced'}
+
+def sidebar(puzzles,current):
+ links=['<a class="chapter intro-link '+('active' if current=='intro' else '')+'" '+('aria-current="page"' if current=='intro' else '')+' href="/luban-lock/">介绍 / Introduction</a>']
+ for level in LEVEL:
+  links.append(f'<h3>{LEVEL[level]}</h3>')
+  for n,(id,tier,_) in enumerate(ORDER,1):
+   if tier!=level:continue
+   p=puzzles[id];active=current==id
+   links.append(f'<a class="chapter {"active" if active else ""}" {"aria-current=page" if active else ""} href="/luban-lock/locks/{id}/"><span class="chapter-number">{n:02d}</span><span>{e(p["cn"])}<small>{e(p["en"])}</small></span></a>')
+ return '<aside class="book-sidebar" id="book-sidebar"><a class="sidebar-home" href="/">🌻 Mina Play Lab</a><h2>鲁班锁学习手册</h2><p class="sidebar-note">24 款 · 由易到难<br>24 documented locks</p><label class="nav-search">查找 / Find a lock<input type="search" id="nav-search" placeholder="名称 / Name" autocomplete="off"></label><nav aria-label="介绍与鲁班锁列表">'+''.join(links)+'</nav><p class="sidebar-note">难度为学习建议，并非统一评级。<br>Suggested learning order.</p></aside>'
+
+def shell(puzzles,current,title,description,content):
+ return f'''<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Mina Play Lab</title><meta name="description" content="{e(description)}"><link rel="stylesheet" href="/luban-lock/style.css"><link rel="stylesheet" href="/luban-lock/book.css?v=20261212-tabs"><script src="/luban-lock/book.js?v=20261212-tabs" defer></script></head><body class="lockbook"><a class="skip" href="#chapter-main">跳到内容 / Skip to content</a><header class="book-top"><button id="sidebar-toggle" aria-controls="book-sidebar" aria-expanded="true">☰ <span>目录 / Chapters</span></button><a href="/luban-lock/">鲁班锁 · Luban Lock Lab</a><a href="/">Mina Play Lab ↗</a></header>{sidebar(puzzles,current)}<main id="chapter-main" tabindex="-1">{content}</main><footer class="book-footer"><a href="/contact.html">Contact</a><a href="/about.html">About</a><a href="/privacy.html">Privacy</a></footer></body></html>'''
+
+def generate(root):
+ puzzles={p['id']:p for p in json.loads((root/'puzzles.json').read_text(encoding='utf-8'))}
+ assert set(puzzles)=={x[0] for x in ORDER}
+ intro=(Path(__file__).parent/'templates/luban-intro.html').read_text(encoding='utf-8')
+ intro='<p class="chapter-kicker">INTRODUCTION / 介绍</p><p class="order-note">从左侧选择一把锁，每把锁都有独立页面。难度综合参考部件数量、槽型辨认、移动顺序与空间配合；同名版本和个人经验会影响实际难度。<br>Choose a chapter on the left. Difficulty is an editorial learning estimate, not a tested or official rating.</p>'+intro
+ intro+='<section class="start-learning"><h2>开始探索 / Start learning</h2><a class="primary" href="/luban-lock/locks/2401/">01 · 三通 / 三根 →</a><p>套装标称 25 款，但现有手册与目录仅确认 24 款。本列表保留这 24 款，待确认后再补齐。</p></section>'
+ (root/'index.html').write_text(shell(puzzles,'intro','鲁班锁介绍与难度目录','认识鲁班、榫卯与鲁班锁，按建议难度探索 24 款已确认的锁。',intro),encoding='utf-8')
+ for n,(id,tier,reason) in enumerate(ORDER,1):
+  p=puzzles[id];custom=id in ('2401','2407');guide='three-bar-guide' if id=='2401' else 'six-bar-guide'
+  content=f'<article class="lock-chapter"><p class="chapter-kicker">LOCK {n:02d} / 24 · {LEVEL[tier]}</p><section class="lock-heading"><img class="lock-thumb" src="/luban-lock/{e(p["image"])}" alt="{e(p["cn"])} 完成外形" width="400" height="300"><div><h1>{e(p["cn"])}</h1><p class="lock-en">{e(p["en"])}</p><p>{e(p["description"])}</p><p class="difficulty-reason">建议难度：{LEVEL[tier]}<br>{reason}</p><a class="primary" href="{e(p["video"])}" target="_blank" rel="noopener noreferrer">▶ 视频教程 / Watch video ↗</a><p class="source-note">{p["pieces"]} 个部件（按手册记录，可能含内部小球） · 颜色不代表部件编号</p></div></section>'
+  content+='<section class="chapter-guide"><h2>逐步图解 / Illustrated guide</h2>'
+  if custom:
+   html=(root/guide/'index.html').read_text(encoding='utf-8')
+   sections=re.search(r'(<section id="parts">.*)</footer>',html,re.S)
+   gallery=sections.group(1).split('<footer>')[0]
+   gallery=re.sub(r'(href|src)="(?!https?:|/|#)([^"]+)"',lambda m:f'{m[1]}="/luban-lock/{guide}/{m[2]}"',gallery)
+   pdf='Three-Bar-Building-Guide.pdf' if id=='2401' else 'Six-Bar-LEGO-Style-Instructions.pdf'
+   content+=f'<p>全部部件 → 组装 → 拆解。箭头位于移动部件上。请先核对槽型；视频圆角可能以直角简化。A–C / A–F 为教学编号。</p><nav class="guide-jumps" aria-label="图解章节"><a href="#parts">全部部件 / Parts</a><a href="#assembly">组装 / Assembly</a><a href="#disassembly">拆解 / Disassembly</a><a href="/luban-lock/{guide}/{pdf}" download>下载 PDF</a></nav>'+gallery+'<p class="source-note">Mina Play Lab 原创建图，参考上方视频。理想模型已检查移动路径，尚未实物验证。</p>'
+  else:
+   content+=f'<p>以下为配套手册图解：先认部件，再按图中编号组装；拆解时从最后一步反向操作。详细的中英双语积木风格图解尚未制作。<br>Original booklet diagrams: identify the parts, then follow the numbered assembly figures. Reverse the sequence to disassemble.</p><a href="/luban-lock/{e(p["guide"])}" target="_blank" rel="noopener"><img class="booklet-guide" src="/luban-lock/{e(p["guide"])}" alt="{e(p["cn"])}：部件与编号组装步骤" loading="lazy"></a><p class="source-note">配套手册第 {p["page"]} 页，第 {p["quadrant"]} 图。点图查看大图。</p><h3>拆解提示 / Disassembly notes</h3><ol>'+''.join('<li>'+e(s)+'</li>' for s in p['steps'])+'</ol>'
+  content+='</section><label class="chapter-check"><input type="checkbox" data-rebuilt="'+id+'"> 我已拆解并复原 / I took it apart and rebuilt it</label><p id="save-status" role="status"></p><nav class="chapter-pager" aria-label="前后章节">'
+  previous=ORDER[n-2][0] if n>1 else None;following=ORDER[n][0] if n<len(ORDER) else None
+  content+=f'<a href="/luban-lock/locks/{previous}/">← {e(puzzles[previous]["cn"])}</a>' if previous else '<a href="/luban-lock/">← 介绍 / Introduction</a>'
+  if following:content+=f'<a href="/luban-lock/locks/{following}/">{e(puzzles[following]["cn"])} →</a>'
+  content+='</nav></article>'
+  dest=root/'locks'/id;dest.mkdir(parents=True,exist_ok=True)
+  (dest/'index.html').write_text(shell(puzzles,id,p['cn']+' · 视频与逐步图解',p['cn']+'鲁班锁：视频教程、部件与组装拆解图解。',content),encoding='utf-8')
+
+if __name__=='__main__':generate(Path(__file__).resolve().parents[1]/'luban-lock')

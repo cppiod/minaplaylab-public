@@ -2,6 +2,7 @@
 from pathlib import Path
 import shutil
 from public_content import prepare
+from luban_pages import generate
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "dist"
@@ -24,6 +25,7 @@ def build():
     for name in DIRECTORIES:
         shutil.copytree(ROOT / name, OUT / name,
                         ignore=shutil.ignore_patterns(".*", "__pycache__", "*.pyc"))
+    generate(OUT / "luban-lock")
     prepare(OUT)
     print(f"Built {sum(p.is_file() for p in OUT.rglob('*'))} public files in dist/")
 
