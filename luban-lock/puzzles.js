@@ -139,11 +139,11 @@ window.LUBAN_PUZZLES = [
     "pieces": 3,
     "frames": 4,
     "description": "Two matching bars with retractable latches lock into a joined outer frame.",
-    "hint": "The small catches inside A and B retract. Release them using the frame movement shown in the video before disengaging the central cross.",
+    "hint": "The small catches inside A and B retract. Spin C as shown: centrifugal action moves the catches along their channels to clear the joint before the cross is disengaged.",
     "steps": [
-      "Grip C and use the frame swing and rotation demonstrated in the video to release the internal latches. Do not force the cross apart while a latch still holds it.",
+      "Grip C and spin in the orientation shown. In the spinning frame, centrifugal action moves the catches outward along their channels to release the joint. Do not force the cross apart while a latch still holds it.",
       "Disengage the central cross and tilt B clear, then withdraw B obliquely through its entry route. Retract its latch by hand when accessible.",
-      "Withdraw A and keep the entire outer frame intact. To rebuild, retract both latches by hand, insert A, place B obliquely and engage the cross, then move the frame as shown to lock."
+      "Withdraw A and keep the entire outer frame intact. To rebuild, retract both latches by hand, insert A, place B obliquely and engage the cross, then spin the frame in the final orientation shown to lock."
     ],
     "page": 2,
     "quadrant": 3,
