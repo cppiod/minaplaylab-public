@@ -469,19 +469,19 @@
     "pieces": 3,
     "frames": 5,
     "description": "Three differently notched bars make a compact cross.",
-    "hint": "The third bar enters and then turns.",
+    "hint": "Find movable part 3 (C). The reference video releases it with an upward 90-degree turn before withdrawal.",
     "steps": [
-      "Hold figure 5 in the same orientation as the guide and reverse the turn shown in figure 4.",
-      "Withdraw C using the path shown in figure 3 once its notch is free.",
-      "Separate A and B by reversing figure 2. Compare this set with Three-way lock: a similar silhouette can hide different slots."
+      "Support parts 1 and 2 (A and B), find movable C, and turn C upward by 90 degrees as shown in the video.",
+      "Withdraw C along the reverse of its insertion path once the quarter turn releases it.",
+      "Separate A and B at their crossed central notches. To assemble, cross A and B, insert C flush, then turn C downward 90 degrees."
     ],
     "page": 6,
     "quadrant": 2,
-    "video": "https://www.bilibili.com/video/BV1CYvbeiECB/",
+    "video": "https://www.bilibili.com/video/BV1rjvDeoEGU/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2409.aspx",
     "image": "assets/lock-2409.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835634477416784.jpg",
-    "guide": "assets/guide-2409.jpg"
+    "guide": "/luban-lock/hero-lock-guide/"
   },
   {
     "id": "2404",

@@ -1,0 +1,204 @@
+{
+  "collections": [
+    "https://space.bilibili.com/401367848/lists/3526579?type=season",
+    "https://space.bilibili.com/401367848/lists/3526569?type=season"
+  ],
+  "count": 24,
+  "published": 4,
+  "remaining": 20,
+  "next": "2402",
+  "entries": [
+    {
+      "id": "2401",
+      "name": "三通 / 三根",
+      "status": "published",
+      "reference": "https://www.bilibili.com/video/BV1HX4y1K7es/",
+      "alternate": null,
+      "reviewed": true
+    },
+    {
+      "id": "2415",
+      "name": "围城",
+      "status": "published",
+      "reference": "https://www.bilibili.com/video/BV1ErvSeQEV8/",
+      "alternate": null,
+      "reviewed": true
+    },
+    {
+      "id": "2409",
+      "name": "好汉锁",
+      "status": "published",
+      "reference": "https://www.bilibili.com/video/BV1rjvDeoEGU/",
+      "alternate": null,
+      "reviewed": true
+    },
+    {
+      "id": "2407",
+      "name": "六根",
+      "status": "published",
+      "reference": "https://www.bilibili.com/video/BV1P5411H7bm/",
+      "alternate": null,
+      "reviewed": true
+    },
+    {
+      "id": "2402",
+      "name": "墙角",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1ZCvSeJESB/",
+      "alternate": "https://www.bilibili.com/video/BV1wBvbePEy4/",
+      "reviewed": false
+    },
+    {
+      "id": "2421",
+      "name": "八角球",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1rjvDeoEgB/",
+      "alternate": "https://www.bilibili.com/video/BV1kvvbeNEdy/",
+      "reviewed": false
+    },
+    {
+      "id": "2398",
+      "name": "足球锁",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1ZrvSeDECy/",
+      "alternate": "https://www.bilibili.com/video/BV1yYvbeiEp2/",
+      "reviewed": false
+    },
+    {
+      "id": "2404",
+      "name": "鲁班球",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1ZCvSeJEFE/",
+      "alternate": "https://www.bilibili.com/video/BV1CYvbeiEQ3/",
+      "reviewed": false
+    },
+    {
+      "id": "2406",
+      "name": "六片拼",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1rjvDeoEFs/",
+      "alternate": "https://www.bilibili.com/video/BV1PYvbeqEnZ/",
+      "reviewed": false
+    },
+    {
+      "id": "2413",
+      "name": "心心相印",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1frvSeDEt8/",
+      "alternate": "https://www.bilibili.com/video/BV1AvvbeKEJu/",
+      "reviewed": false
+    },
+    {
+      "id": "2412",
+      "name": "兄弟同心",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1ErvSeQEns/",
+      "alternate": "https://www.bilibili.com/video/BV1AvvbeKECi/",
+      "reviewed": false
+    },
+    {
+      "id": "2400",
+      "name": "小九通",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1oCvSeJEU3/",
+      "alternate": "https://www.bilibili.com/video/BV1rBvbeAEhJ/",
+      "reviewed": false
+    },
+    {
+      "id": "2403",
+      "name": "梅花锁",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1ZCvSeJESF/",
+      "alternate": "https://www.bilibili.com/video/BV1wBvbePEFF/",
+      "reviewed": false
+    },
+    {
+      "id": "2419",
+      "name": "方锁",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1rjvDeoEZ8/",
+      "alternate": "https://www.bilibili.com/video/BV1kvvbePE19/",
+      "reviewed": false
+    },
+    {
+      "id": "2411",
+      "name": "圆球",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1ZrvSeDEtB/",
+      "alternate": "https://www.bilibili.com/video/BV1CvvbeNE2D/",
+      "reviewed": false
+    },
+    {
+      "id": "2418",
+      "name": "酒桶",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1zHvDeWEVn/",
+      "alternate": "https://www.bilibili.com/video/BV1AvvbeKE69/",
+      "reviewed": false
+    },
+    {
+      "id": "2414",
+      "name": "爱心锁",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1JrvSeQEA7/",
+      "alternate": "https://www.bilibili.com/video/BV1PvvbeKEux/",
+      "reviewed": false
+    },
+    {
+      "id": "2408",
+      "name": "孔明球",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1cjvDeZE4k/",
+      "alternate": "https://www.bilibili.com/video/BV1PYvbeqE92/",
+      "reviewed": false
+    },
+    {
+      "id": "2405",
+      "name": "笼中取球",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1rjvDeoEfg/",
+      "alternate": "https://www.bilibili.com/video/BV1PYvbeqEJE/",
+      "reviewed": false
+    },
+    {
+      "id": "2417",
+      "name": "笼中取宝",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1yGvDe8ETd/",
+      "alternate": "https://www.bilibili.com/video/BV1PvvbeKEMq/",
+      "reviewed": false
+    },
+    {
+      "id": "2399",
+      "name": "中字锁",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1ErvSeQEGF/",
+      "alternate": "https://www.bilibili.com/video/BV1rBvbeAES3/",
+      "reviewed": false
+    },
+    {
+      "id": "2416",
+      "name": "十五通",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1ErvSeQEVU/",
+      "alternate": "https://www.bilibili.com/video/BV1pvvbeKEZM/",
+      "reviewed": false
+    },
+    {
+      "id": "2410",
+      "name": "准心",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1ZrvSeDEeq/",
+      "alternate": "https://www.bilibili.com/video/BV1kvvbeNEQA/",
+      "reviewed": false
+    },
+    {
+      "id": "2420",
+      "name": "二十四锁",
+      "status": "queued",
+      "reference": "https://www.bilibili.com/video/BV1HjvDeZEfx/",
+      "alternate": "https://www.bilibili.com/video/BV1CvvbeNE6F/",
+      "reviewed": false
+    }
+  ]
+}
