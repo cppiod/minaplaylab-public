@@ -353,25 +353,25 @@
   },
   {
     "id": "2401",
-    "cn": "三通",
-    "en": "Three-way lock",
+    "cn": "三通 / 三根",
+    "en": "Three-bar / Three-way lock",
     "family": "Small assemblies",
     "pieces": 3,
     "frames": 5,
-    "description": "Three slotted parts cross on three directions.",
-    "hint": "The last downward slide closes the three-part cross.",
+    "description": "One closed-window bar and two open-notched bars form a three-axis joint.",
+    "hint": "Shift the gold B bar aside first to clear the green C bar’s upward path.",
     "steps": [
-      "Hold the completed figure 5 as shown. Reverse the downward slide in figure 4 until the locking notch clears.",
-      "Withdraw C along its insertion direction in figure 3 without twisting the two remaining parts.",
-      "Separate A and B by reversing figures 2 and 1. Notice how three perpendicular directions block one another."
+      "Support A and C. Slide B along its own length to align its open notch with A, as shown in Disassembly 1.",
+      "Slide C straight up the upright A bar and off its top. Keep B in the offset position.",
+      "Withdraw B through A’s window along its own long axis. Match all three notch shapes before rebuilding."
     ],
     "page": 5,
     "quadrant": 1,
-    "video": "https://www.bilibili.com/video/BV1rBvbeAE1g/",
+    "video": "https://www.bilibili.com/video/BV1HX4y1K7es/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2401.aspx",
     "image": "assets/lock-2401.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/202483584226121538.jpg",
-    "guide": "assets/guide-2401.jpg"
+    "guide": "/luban-lock/three-bar-guide/"
   },
   {
     "id": "2407",
