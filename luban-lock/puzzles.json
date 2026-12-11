@@ -138,16 +138,16 @@
     "family": "Small assemblies",
     "pieces": 3,
     "frames": 4,
-    "description": "Two slotted panels are captured by a surrounding frame.",
-    "hint": "Keep C as one joined frame. Gently turn it to find clearance before lifting the second bar out of the central notch.",
+    "description": "Two matching bars with retractable latches lock into a joined outer frame.",
+    "hint": "The small catches inside A and B retract. Release them using the frame movement shown in the video before disengaging the central cross.",
     "steps": [
-      "Support both notched bars. Turn the joined C frame gently to find a clearance position; do not force a fixed angle.",
-      "Lift or gently tilt B just enough to disengage its central notch, then withdraw it through the same pair of windows. Match any locating pins to your actual model.",
-      "Withdraw A along its own length. Keep the entire C frame and any small pins intact. Follow the illustrated disassembly section."
+      "Grip C and use the frame swing and rotation demonstrated in the video to release the internal latches. Do not force the cross apart while a latch still holds it.",
+      "Disengage the central cross and tilt B clear, then withdraw B obliquely through its entry route. Retract its latch by hand when accessible.",
+      "Withdraw A and keep the entire outer frame intact. To rebuild, retract both latches by hand, insert A, place B obliquely and engage the cross, then move the frame as shown to lock."
     ],
     "page": 2,
     "quadrant": 3,
-    "video": "https://www.bilibili.com/video/BV12k4y1m7NM/",
+    "video": "https://www.bilibili.com/video/BV1ErvSeQEV8/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2415.aspx",
     "image": "assets/lock-2415.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835533723112731.jpg",

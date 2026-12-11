@@ -5,7 +5,7 @@ from html import escape as e
 
 ORDER=[('2401',1,'先练习三个方向与最后落位。'),('2415',1,'三件结构，先观察外框与槽口。'),('2409',1,'三件结构，需要留意转动方向。'),('2407',2,'六根槽型不同，练习认件与顺序。'),('2402',2,'观察六片的转角与相互约束。'),('2421',2,'先组合两组三件，再合拢。'),('2398',2,'六件球壳，需要对齐曲面。'),('2404',2,'六件球体，留意交叉方向。'),('2406',2,'六片围合，注意内部小球。'),('2413',2,'六件相连，需要多步调整。'),('2412',3,'九件嵌套，先分清内外层。'),('2400',3,'九根交错，按层记录顺序。'),('2403',3,'直杆与花瓣件混合，注意方向。'),('2419',3,'十二件方形结构，内部通道隐藏。'),('2411',3,'十二件曲面结构，容易混淆方向。'),('2418',3,'十二件桶形结构，需要保持框架。'),('2414',3,'十二件异形外壳，注意内部滑动件。'),('2408',3,'十二件球体，需要辨认不同曲面与骨架。'),('2405',4,'笼架与小球结合，需要追踪内部空间。'),('2417',4,'内部藏件与外笼结合，需要分阶段拆装。'),('2399',4,'十二根形成多层窗口，顺序较长。'),('2416',4,'十五根多层交错，重复件多。'),('2410',4,'十九件核心结构，认件与空间关系更复杂。'),('2420',4,'二十四根密集交错，需要逐层管理部件。')]
 LEVEL={1:'入门 / Beginner',2:'基础挑战 / Developing',3:'进阶 / Intermediate',4:'高阶 / Advanced'}
-GUIDES={'2401':('three-bar-guide','Three-Bar-Building-Guide.pdf'),'2407':('six-bar-guide','Six-Bar-LEGO-Style-Instructions.pdf'),'2415':('walled-city-guide','Walled-City-Building-Guide.pdf')}
+GUIDES={'2401':('three-bar-guide','Three-Bar-Building-Guide.pdf'),'2407':('six-bar-guide','Six-Bar-LEGO-Style-Instructions.pdf'),'2415':('walled-city-guide','Walled-City-Building-Guide-v2.pdf')}
 
 def sidebar(puzzles,current):
  links=['<a class="chapter intro-link '+('active' if current=='intro' else '')+'" '+('aria-current="page"' if current=='intro' else '')+' href="/luban-lock/">介绍 / Introduction</a>']
@@ -36,7 +36,7 @@ def generate(root):
    sections=re.search(r'(<section id="parts">.*)</footer>',html,re.S)
    gallery=sections.group(1).split('<footer>')[0]
    gallery=re.sub(r'(href|src)="(?!https?:|/|#)([^"]+)"',lambda m:f'{m[1]}="/luban-lock/{guide}/{m[2]}"',gallery)
-   note='围城：A、B 为两根带槽木条，C 是一个整体交叉窗框。孔销细节、比例与转动让位为示意，未测量实物尺寸或验证实际运动。 / Walled City: schematic proportions, pin details and clearance; not dimensioned or physically tested.' if id=='2415' else '请先核对槽型；视频圆角可能以直角简化。A–C / A–F 为教学编号。理想模型已检查移动路径，尚未实物验证。'
+   note='活动扣修正版：A 为视频配件 1（黄色），B 为配件 2（绿色），两件形状相同；C 为完整外框。装入前手动收起活动扣，B 斜放扣成十字，再按视频甩动外框锁定。拆解先释放活动扣。角度和内部结构为示意，未实物验证。 / Revised retractable-latch guide: retract both latches, insert A, place B obliquely, engage the cross, then move C as shown to lock. Schematic angles and internals; not physically tested.' if id=='2415' else '请先核对槽型；视频圆角可能以直角简化。A–C / A–F 为教学编号。理想模型已检查移动路径，尚未实物验证。'
    content+=f'<p>全部部件 → 组装 → 拆解。箭头位于移动部件上。</p><p class="source-note">{note}</p><nav class="guide-jumps" aria-label="图解章节"><a href="#parts">全部部件 / Parts</a><a href="#assembly">组装 / Assembly</a><a href="#disassembly">拆解 / Disassembly</a><a href="/luban-lock/{guide}/{pdf}" download>下载 PDF</a></nav>'+gallery+'<p class="source-note">Mina Play Lab 原创建图与排版，参考本页上方视频；颜色与字母为教学标记。</p>'
   else:
    content+=f'<p>以下为配套手册图解：先认部件，再按图中编号组装；拆解时从最后一步反向操作。详细的中英双语积木风格图解尚未制作。<br>Original booklet diagrams: identify the parts, then follow the numbered assembly figures. Reverse the sequence to disassemble.</p><a href="/luban-lock/{e(p["guide"])}" target="_blank" rel="noopener"><img class="booklet-guide" src="/luban-lock/{e(p["guide"])}" alt="{e(p["cn"])}：部件与编号组装步骤" loading="lazy"></a><p class="source-note">配套手册第 {p["page"]} 页，第 {p["quadrant"]} 图。点图查看大图。</p><h3>拆解提示 / Disassembly notes</h3><ol>'+''.join('<li>'+e(s)+'</li>' for s in p['steps'])+'</ol>'
