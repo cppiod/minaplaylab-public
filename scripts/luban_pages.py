@@ -35,7 +35,6 @@ def generate(root):
  for n,(id,tier,reason) in enumerate(ORDER,1):
   p=puzzles[id];custom=id in GUIDES;guide,pdf=GUIDES.get(id,('',''))
   content=f'<article class="lock-chapter"><p class="chapter-kicker">LOCK {n:02d} / 24 · {LEVEL[tier]}</p><section class="lock-heading"><img class="lock-thumb" src="/luban-lock/{e(p["image"])}" alt="{e(p["cn"])} 完成外形" width="400" height="300"><div><h1>{e(p["cn"])}</h1><p class="lock-en">{e(p["en"])}</p><p>{e(p["description"])}</p><p class="difficulty-reason">建议难度：{LEVEL[tier]}<br>{reason}</p><a class="primary" href="{e(p["video"])}" target="_blank" rel="noopener noreferrer">▶ 英文视频教程 / Watch English video ↗</a><p class="source-note">{p["pieces"]} 个部件（按手册记录，可能含内部小球） · 颜色不代表部件编号</p></div></section>'
-  content+=f'<a class="english-video-qr" href="{e(p["video"])}" target="_blank" rel="noopener noreferrer"><img src="/luban-lock/assets/video-qr-{id}.png" alt="{e(p["cn"])}英文视频二维码 / English tutorial QR code" width="160" height="160" loading="lazy"><span>扫码或点击查看英文视频<br>Scan or tap for the English tutorial</span></a>'
   content+='<section class="chapter-guide"><h2>逐步图解 / Illustrated guide</h2>'
   if custom:
    html=(root/guide/'index.html').read_text(encoding='utf-8')
