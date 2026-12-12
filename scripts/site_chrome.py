@@ -75,7 +75,7 @@ def apply(text, rel, labels, activities, titles):
     header='''<div class="mpl-site-header" role="banner"><a class="mpl-brand" href="/" aria-label="Mina Play Lab home"><img src="/shared/minaplaylab-logo.png" alt="" width="64" height="64"><span>Mina Play Lab</span></a><nav aria-label="Main navigation"><a href="/">All activities</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav></div>'''
     breadcrumb='<nav class="mpl-breadcrumbs" aria-label="Breadcrumb"><ol>'+''.join(links)+'</ol></nav>'
     footer='''<div class="mpl-site-footer" role="contentinfo"><div><a class="mpl-brand" href="/"><img src="/shared/minaplaylab-logo.png" alt="" width="48" height="48"><span>Mina Play Lab</span></a><p>Learn, create, and play.</p></div><nav aria-label="Footer navigation"><a href="/">Home &amp; activities</a><a href="/about.html">About</a><a href="/parents-and-teachers.html">Parents &amp; teachers</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a><a href="/backups.html">Back up your data</a></nav></div>'''
-    text=text.replace('</head>','<link rel="stylesheet" href="/shared/site-chrome.css?v=20261212"></head>',1)
+    text=text.replace('</head>','<link rel="stylesheet" href="/shared/site-chrome.css?v=20261212-sidebar-fix"></head>',1)
     text=re.sub(r'(<body\b[^>]*>)',lambda m:m[1]+header+breadcrumb,text,count=1,flags=re.I)
     text=text.replace('</body>',footer+'</body>',1)
     return text
