@@ -15,11 +15,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 1,
     "quadrant": 1,
-    "video": "https://www.bilibili.com/video/BV1PYvbeqE92/",
+    "video": "https://www.bilibili.com/video/BV1NtvSehEVi/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2408.aspx",
     "image": "assets/lock-2408.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835646732155873.jpg",
-    "guide": "assets/guide-2408.jpg"
+    "guide": "assets/guide-2408.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1PYvbeqE92/",
+    "videoLanguage": "en"
   },
   {
     "id": "2419",
@@ -37,11 +39,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 1,
     "quadrant": 2,
-    "video": "https://www.bilibili.com/video/BV1kvvbePE19/",
+    "video": "https://www.bilibili.com/video/BV14svSeYEEW/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2419.aspx",
     "image": "assets/lock-2419.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835450668831556.jpg",
-    "guide": "assets/guide-2419.jpg"
+    "guide": "assets/guide-2419.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1kvvbePE19/",
+    "videoLanguage": "en"
   },
   {
     "id": "2400",
@@ -59,11 +63,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 1,
     "quadrant": 3,
-    "video": "https://www.bilibili.com/video/BV1rBvbeAEhJ/",
+    "video": "https://www.bilibili.com/video/BV1N4vSewEUU/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2400.aspx",
     "image": "assets/lock-2400.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835816517936292.jpg",
-    "guide": "assets/guide-2400.jpg"
+    "guide": "assets/guide-2400.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1rBvbeAEhJ/",
+    "videoLanguage": "en"
   },
   {
     "id": "2420",
@@ -81,11 +87,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 1,
     "quadrant": 4,
-    "video": "https://www.bilibili.com/video/BV1CvvbeNE6F/",
+    "video": "https://www.bilibili.com/video/BV12svSeYEYQ/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2420.aspx",
     "image": "assets/lock-2420.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835442154425161.jpg",
-    "guide": "assets/guide-2420.jpg"
+    "guide": "assets/guide-2420.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1CvvbeNE6F/",
+    "videoLanguage": "en"
   },
   {
     "id": "2411",
@@ -103,11 +111,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 2,
     "quadrant": 1,
-    "video": "https://www.bilibili.com/video/BV1CvvbeNE2D/",
+    "video": "https://www.bilibili.com/video/BV1CevSe4EFT/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2411.aspx",
     "image": "assets/lock-2411.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835614987152520.jpg",
-    "guide": "assets/guide-2411.jpg"
+    "guide": "assets/guide-2411.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1CvvbeNE2D/",
+    "videoLanguage": "en"
   },
   {
     "id": "2410",
@@ -125,11 +135,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 2,
     "quadrant": 2,
-    "video": "https://www.bilibili.com/video/BV1kvvbeNEQA/",
+    "video": "https://www.bilibili.com/video/BV1wevSe4EjE/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2410.aspx",
     "image": "assets/lock-2410.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/202483562587330271.jpg",
-    "guide": "assets/guide-2410.jpg"
+    "guide": "assets/guide-2410.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1kvvbeNEQA/",
+    "videoLanguage": "en"
   },
   {
     "id": "2415",
@@ -147,11 +159,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 2,
     "quadrant": 3,
-    "video": "https://www.bilibili.com/video/BV1ErvSeQEV8/",
+    "video": "https://www.bilibili.com/video/BV1KsvSeYEBG/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2415.aspx",
     "image": "assets/lock-2415.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835533723112731.jpg",
-    "guide": "/luban-lock/walled-city-guide/"
+    "guide": "/luban-lock/walled-city-guide/",
+    "chineseVideo": "https://www.bilibili.com/video/BV1ErvSeQEV8/",
+    "videoLanguage": "en"
   },
   {
     "id": "2416",
@@ -169,11 +183,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 2,
     "quadrant": 4,
-    "video": "https://www.bilibili.com/video/BV1pvvbeKEZM/",
+    "video": "https://www.bilibili.com/video/BV12svSeYEik/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2416.aspx",
     "image": "assets/lock-2416.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835523544590539.jpg",
-    "guide": "assets/guide-2416.jpg"
+    "guide": "assets/guide-2416.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1pvvbeKEZM/",
+    "videoLanguage": "en"
   },
   {
     "id": "2399",
@@ -191,11 +207,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 3,
     "quadrant": 1,
-    "video": "https://www.bilibili.com/video/BV1rBvbeAES3/",
+    "video": "https://www.bilibili.com/video/BV1K4vSewECT/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2399.aspx",
     "image": "assets/lock-2399.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835825705505518.jpg",
-    "guide": "assets/guide-2399.jpg"
+    "guide": "assets/guide-2399.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1rBvbeAES3/",
+    "videoLanguage": "en"
   },
   {
     "id": "2421",
@@ -213,11 +231,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 3,
     "quadrant": 2,
-    "video": "https://www.bilibili.com/video/BV1kvvbeNEdy/",
+    "video": "https://www.bilibili.com/video/BV1kevSe4Ees/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2421.aspx",
     "image": "assets/lock-2421.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024833511340110717.jpg",
-    "guide": "assets/guide-2421.jpg"
+    "guide": "assets/guide-2421.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1kvvbeNEdy/",
+    "videoLanguage": "en"
   },
   {
     "id": "2398",
@@ -235,11 +255,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 3,
     "quadrant": 3,
-    "video": "https://www.bilibili.com/video/BV1yYvbeiEp2/",
+    "video": "https://www.bilibili.com/video/BV1N4vSewERK/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2398.aspx",
     "image": "assets/lock-2398.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835834151130764.jpg",
-    "guide": "assets/guide-2398.jpg"
+    "guide": "assets/guide-2398.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1yYvbeiEp2/",
+    "videoLanguage": "en"
   },
   {
     "id": "2405",
@@ -257,11 +279,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 3,
     "quadrant": 4,
-    "video": "https://www.bilibili.com/video/BV1PYvbeqEJE/",
+    "video": "https://www.bilibili.com/video/BV144vSewE5r/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2405.aspx",
     "image": "assets/lock-2405.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835717450930593.jpg",
-    "guide": "assets/guide-2405.jpg"
+    "guide": "assets/guide-2405.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1PYvbeqEJE/",
+    "videoLanguage": "en"
   },
   {
     "id": "2417",
@@ -279,11 +303,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 4,
     "quadrant": 1,
-    "video": "https://www.bilibili.com/video/BV1PvvbeKEMq/",
+    "video": "https://www.bilibili.com/video/BV1KsvSeYERf/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2417.aspx",
     "image": "assets/lock-2417.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835513116845577.jpg",
-    "guide": "assets/guide-2417.jpg"
+    "guide": "assets/guide-2417.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1PvvbeKEMq/",
+    "videoLanguage": "en"
   },
   {
     "id": "2403",
@@ -301,11 +327,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 4,
     "quadrant": 2,
-    "video": "https://www.bilibili.com/video/BV1wBvbePEFF/",
+    "video": "https://www.bilibili.com/video/BV1x4vSewEEy/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2403.aspx",
     "image": "assets/lock-2403.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/202483574145123171.jpg",
-    "guide": "assets/guide-2403.jpg"
+    "guide": "assets/guide-2403.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1wBvbePEFF/",
+    "videoLanguage": "en"
   },
   {
     "id": "2414",
@@ -323,11 +351,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 4,
     "quadrant": 3,
-    "video": "https://www.bilibili.com/video/BV1PvvbeKEux/",
+    "video": "https://www.bilibili.com/video/BV14svSeYEnY/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2414.aspx",
     "image": "assets/lock-2414.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835542831484774.jpg",
-    "guide": "assets/guide-2414.jpg"
+    "guide": "assets/guide-2414.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1PvvbeKEux/",
+    "videoLanguage": "en"
   },
   {
     "id": "2413",
@@ -345,11 +375,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 4,
     "quadrant": 4,
-    "video": "https://www.bilibili.com/video/BV1AvvbeKEJu/",
+    "video": "https://www.bilibili.com/video/BV1wavSeZERU/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2413.aspx",
     "image": "assets/lock-2413.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835552364119802.jpg",
-    "guide": "assets/guide-2413.jpg"
+    "guide": "assets/guide-2413.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1AvvbeKEJu/",
+    "videoLanguage": "en"
   },
   {
     "id": "2401",
@@ -367,11 +399,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 5,
     "quadrant": 1,
-    "video": "https://www.bilibili.com/video/BV1HX4y1K7es/",
+    "video": "https://www.bilibili.com/video/BV1x4vSewE6x/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2401.aspx",
     "image": "assets/lock-2401.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/202483584226121538.jpg",
-    "guide": "/luban-lock/three-bar-guide/"
+    "guide": "/luban-lock/three-bar-guide/",
+    "chineseVideo": "https://www.bilibili.com/video/BV1HX4y1K7es/",
+    "videoLanguage": "en"
   },
   {
     "id": "2407",
@@ -389,11 +423,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 5,
     "quadrant": 2,
-    "video": "https://www.bilibili.com/video/BV1P5411H7bm/",
+    "video": "https://www.bilibili.com/video/BV124vSewECM/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2407.aspx",
     "image": "assets/lock-2407.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835656452992155.jpg",
-    "guide": "/luban-lock/six-bar-guide/"
+    "guide": "/luban-lock/six-bar-guide/",
+    "chineseVideo": "https://www.bilibili.com/video/BV1P5411H7bm/",
+    "videoLanguage": "en"
   },
   {
     "id": "2402",
@@ -411,11 +447,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 5,
     "quadrant": 3,
-    "video": "https://www.bilibili.com/video/BV1wBvbePEy4/",
+    "video": "https://www.bilibili.com/video/BV114vSewESu/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2402.aspx",
     "image": "assets/lock-2402.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835752364153734.jpg",
-    "guide": "assets/guide-2402.jpg"
+    "guide": "assets/guide-2402.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1wBvbePEy4/",
+    "videoLanguage": "en"
   },
   {
     "id": "2418",
@@ -433,11 +471,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 5,
     "quadrant": 4,
-    "video": "https://www.bilibili.com/video/BV1AvvbeKE69/",
+    "video": "https://www.bilibili.com/video/BV1KsvSeYEkJ/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2418.aspx",
     "image": "assets/lock-2418.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/202483551867589271.jpg",
-    "guide": "assets/guide-2418.jpg"
+    "guide": "assets/guide-2418.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1AvvbeKE69/",
+    "videoLanguage": "en"
   },
   {
     "id": "2406",
@@ -455,11 +495,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 6,
     "quadrant": 1,
-    "video": "https://www.bilibili.com/video/BV1PYvbeqEnZ/",
+    "video": "https://www.bilibili.com/video/BV1x4vSewEBq/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2406.aspx",
     "image": "assets/lock-2406.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/202483577135705738.jpg",
-    "guide": "assets/guide-2406.jpg"
+    "guide": "assets/guide-2406.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1PYvbeqEnZ/",
+    "videoLanguage": "en"
   },
   {
     "id": "2409",
@@ -477,11 +519,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 6,
     "quadrant": 2,
-    "video": "https://www.bilibili.com/video/BV1rjvDeoEGU/",
+    "video": "https://www.bilibili.com/video/BV1NtvSehE5Y/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2409.aspx",
     "image": "assets/lock-2409.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835634477416784.jpg",
-    "guide": "/luban-lock/hero-lock-guide/"
+    "guide": "/luban-lock/hero-lock-guide/",
+    "chineseVideo": "https://www.bilibili.com/video/BV1rjvDeoEGU/",
+    "videoLanguage": "en"
   },
   {
     "id": "2404",
@@ -499,11 +543,13 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 6,
     "quadrant": 3,
-    "video": "https://www.bilibili.com/video/BV1CYvbeiEQ3/",
+    "video": "https://www.bilibili.com/video/BV1x4vSewEpt/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2404.aspx",
     "image": "assets/lock-2404.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/2024835731232989705.jpg",
-    "guide": "assets/guide-2404.jpg"
+    "guide": "assets/guide-2404.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1CYvbeiEQ3/",
+    "videoLanguage": "en"
   },
   {
     "id": "2412",
@@ -521,10 +567,12 @@ window.LUBAN_PUZZLES = [
     ],
     "page": 6,
     "quadrant": 4,
-    "video": "https://www.bilibili.com/video/BV1AvvbeKECi/",
+    "video": "https://www.bilibili.com/video/BV1HevSe4EfX/",
     "source": "http://sanronglbs.centoooo.cn/sanronglbs/ProductShow-2412.aspx",
     "image": "assets/lock-2412.jpg",
     "imageSource": "https://sanronglbs.centoooo.cn/UploadFile/516/Images/202483563383153337.jpg",
-    "guide": "assets/guide-2412.jpg"
+    "guide": "assets/guide-2412.jpg",
+    "chineseVideo": "https://www.bilibili.com/video/BV1AvvbeKECi/",
+    "videoLanguage": "en"
   }
 ];

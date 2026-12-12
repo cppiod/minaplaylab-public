@@ -14,7 +14,8 @@
       "status": "published",
       "reference": "https://www.bilibili.com/video/BV1HX4y1K7es/",
       "alternate": null,
-      "reviewed": true
+      "reviewed": true,
+      "englishVideo": "https://www.bilibili.com/video/BV1x4vSewE6x/"
     },
     {
       "id": "2415",
@@ -22,7 +23,8 @@
       "status": "published",
       "reference": "https://www.bilibili.com/video/BV1ErvSeQEV8/",
       "alternate": null,
-      "reviewed": true
+      "reviewed": true,
+      "englishVideo": "https://www.bilibili.com/video/BV1KsvSeYEBG/"
     },
     {
       "id": "2409",
@@ -30,7 +32,8 @@
       "status": "published",
       "reference": "https://www.bilibili.com/video/BV1rjvDeoEGU/",
       "alternate": null,
-      "reviewed": true
+      "reviewed": true,
+      "englishVideo": "https://www.bilibili.com/video/BV1NtvSehE5Y/"
     },
     {
       "id": "2407",
@@ -38,7 +41,8 @@
       "status": "published",
       "reference": "https://www.bilibili.com/video/BV1P5411H7bm/",
       "alternate": null,
-      "reviewed": true
+      "reviewed": true,
+      "englishVideo": "https://www.bilibili.com/video/BV124vSewECM/"
     },
     {
       "id": "2402",
@@ -46,7 +50,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1ZCvSeJESB/",
       "alternate": "https://www.bilibili.com/video/BV1wBvbePEy4/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV114vSewESu/"
     },
     {
       "id": "2421",
@@ -54,7 +59,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1rjvDeoEgB/",
       "alternate": "https://www.bilibili.com/video/BV1kvvbeNEdy/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1kevSe4Ees/"
     },
     {
       "id": "2398",
@@ -62,7 +68,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1ZrvSeDECy/",
       "alternate": "https://www.bilibili.com/video/BV1yYvbeiEp2/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1N4vSewERK/"
     },
     {
       "id": "2404",
@@ -70,7 +77,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1ZCvSeJEFE/",
       "alternate": "https://www.bilibili.com/video/BV1CYvbeiEQ3/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1x4vSewEpt/"
     },
     {
       "id": "2406",
@@ -78,7 +86,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1rjvDeoEFs/",
       "alternate": "https://www.bilibili.com/video/BV1PYvbeqEnZ/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1x4vSewEBq/"
     },
     {
       "id": "2413",
@@ -86,7 +95,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1frvSeDEt8/",
       "alternate": "https://www.bilibili.com/video/BV1AvvbeKEJu/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1wavSeZERU/"
     },
     {
       "id": "2412",
@@ -94,7 +104,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1ErvSeQEns/",
       "alternate": "https://www.bilibili.com/video/BV1AvvbeKECi/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1HevSe4EfX/"
     },
     {
       "id": "2400",
@@ -102,7 +113,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1oCvSeJEU3/",
       "alternate": "https://www.bilibili.com/video/BV1rBvbeAEhJ/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1N4vSewEUU/"
     },
     {
       "id": "2403",
@@ -110,7 +122,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1ZCvSeJESF/",
       "alternate": "https://www.bilibili.com/video/BV1wBvbePEFF/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1x4vSewEEy/"
     },
     {
       "id": "2419",
@@ -118,7 +131,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1rjvDeoEZ8/",
       "alternate": "https://www.bilibili.com/video/BV1kvvbePE19/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV14svSeYEEW/"
     },
     {
       "id": "2411",
@@ -126,7 +140,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1ZrvSeDEtB/",
       "alternate": "https://www.bilibili.com/video/BV1CvvbeNE2D/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1CevSe4EFT/"
     },
     {
       "id": "2418",
@@ -134,7 +149,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1zHvDeWEVn/",
       "alternate": "https://www.bilibili.com/video/BV1AvvbeKE69/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1KsvSeYEkJ/"
     },
     {
       "id": "2414",
@@ -142,7 +158,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1JrvSeQEA7/",
       "alternate": "https://www.bilibili.com/video/BV1PvvbeKEux/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV14svSeYEnY/"
     },
     {
       "id": "2408",
@@ -150,7 +167,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1cjvDeZE4k/",
       "alternate": "https://www.bilibili.com/video/BV1PYvbeqE92/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1NtvSehEVi/"
     },
     {
       "id": "2405",
@@ -158,7 +176,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1rjvDeoEfg/",
       "alternate": "https://www.bilibili.com/video/BV1PYvbeqEJE/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV144vSewE5r/"
     },
     {
       "id": "2417",
@@ -166,7 +185,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1yGvDe8ETd/",
       "alternate": "https://www.bilibili.com/video/BV1PvvbeKEMq/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1KsvSeYERf/"
     },
     {
       "id": "2399",
@@ -174,7 +194,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1ErvSeQEGF/",
       "alternate": "https://www.bilibili.com/video/BV1rBvbeAES3/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1K4vSewECT/"
     },
     {
       "id": "2416",
@@ -182,7 +203,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1ErvSeQEVU/",
       "alternate": "https://www.bilibili.com/video/BV1pvvbeKEZM/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV12svSeYEik/"
     },
     {
       "id": "2410",
@@ -190,7 +212,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1ZrvSeDEeq/",
       "alternate": "https://www.bilibili.com/video/BV1kvvbeNEQA/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV1wevSe4EjE/"
     },
     {
       "id": "2420",
@@ -198,7 +221,8 @@
       "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1HjvDeZEfx/",
       "alternate": "https://www.bilibili.com/video/BV1CvvbeNE6F/",
-      "reviewed": false
+      "reviewed": false,
+      "englishVideo": "https://www.bilibili.com/video/BV12svSeYEYQ/"
     }
   ]
 }
