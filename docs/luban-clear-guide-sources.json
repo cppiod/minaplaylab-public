@@ -12,7 +12,7 @@
       "id": "2406",
       "name": "六片拼",
       "pdfPage": 2,
-      "asset": "assets/guide-clear-2406.jpeg",
+      "asset": "assets/guide-video-2406.jpg",
       "width": 944,
       "height": 1104
     },
@@ -20,7 +20,7 @@
       "id": "2404",
       "name": "鲁班球",
       "pdfPage": 4,
-      "asset": "assets/guide-clear-2404.jpeg",
+      "asset": "assets/guide-video-2404.jpg",
       "width": 944,
       "height": 1104
     },
@@ -28,7 +28,7 @@
       "id": "2409",
       "name": "好汉锁",
       "pdfPage": 5,
-      "asset": "assets/guide-clear-2409.jpeg",
+      "asset": "assets/guide-video-2409.jpg",
       "width": 944,
       "height": 1088
     },
@@ -36,7 +36,7 @@
       "id": "2402",
       "name": "墙角",
       "pdfPage": 7,
-      "asset": "assets/guide-clear-2402.jpeg",
+      "asset": "assets/guide-video-2402.jpg",
       "width": 944,
       "height": 1088
     },
@@ -44,7 +44,7 @@
       "id": "2400",
       "name": "小九通",
       "pdfPage": 8,
-      "asset": "assets/guide-clear-2400.jpeg",
+      "asset": "assets/guide-video-2400.jpg",
       "width": 944,
       "height": 1088
     },
@@ -52,7 +52,7 @@
       "id": "2419",
       "name": "方锁",
       "pdfPage": 9,
-      "asset": "assets/guide-clear-2419.jpeg",
+      "asset": "assets/guide-video-2419.jpg",
       "width": 944,
       "height": 1104
     },
@@ -60,7 +60,7 @@
       "id": "2410",
       "name": "准心",
       "pdfPage": 10,
-      "asset": "assets/guide-clear-2410.jpeg",
+      "asset": "assets/guide-video-2410.jpg",
       "width": 944,
       "height": 1104
     },
@@ -68,7 +68,7 @@
       "id": "2408",
       "name": "孔明球",
       "pdfPage": 11,
-      "asset": "assets/guide-clear-2408.jpeg",
+      "asset": "assets/guide-video-2408.jpg",
       "width": 944,
       "height": 1104
     },
@@ -76,7 +76,7 @@
       "id": "2411",
       "name": "圆球",
       "pdfPage": 12,
-      "asset": "assets/guide-clear-2411.jpeg",
+      "asset": "assets/guide-video-2411.jpg",
       "width": 944,
       "height": 1104
     },
@@ -84,7 +84,7 @@
       "id": "2398",
       "name": "足球锁",
       "pdfPage": 13,
-      "asset": "assets/guide-clear-2398.jpeg",
+      "asset": "assets/guide-video-2398.jpg",
       "width": 944,
       "height": 1104
     },
@@ -92,7 +92,7 @@
       "id": "2414",
       "name": "爱心锁",
       "pdfPage": 14,
-      "asset": "assets/guide-clear-2414.jpeg",
+      "asset": "assets/guide-video-2414.jpg",
       "width": 944,
       "height": 1104
     },
@@ -100,7 +100,7 @@
       "id": "2418",
       "name": "酒桶",
       "pdfPage": 15,
-      "asset": "assets/guide-clear-2418.jpeg",
+      "asset": "assets/guide-video-2418.jpg",
       "width": 944,
       "height": 1104
     },
@@ -108,7 +108,7 @@
       "id": "2412",
       "name": "兄弟同心",
       "pdfPage": 16,
-      "asset": "assets/guide-clear-2412.jpeg",
+      "asset": "assets/guide-video-2412.jpg",
       "width": 944,
       "height": 1104
     },
@@ -116,7 +116,7 @@
       "id": "2413",
       "name": "心心相印",
       "pdfPage": 17,
-      "asset": "assets/guide-clear-2413.jpeg",
+      "asset": "assets/guide-video-2413.jpg",
       "width": 944,
       "height": 1104
     },
@@ -124,7 +124,7 @@
       "id": "2405",
       "name": "笼中取球",
       "pdfPage": 18,
-      "asset": "assets/guide-clear-2405.jpeg",
+      "asset": "assets/guide-video-2405.jpg",
       "width": 944,
       "height": 1104
     },
@@ -132,7 +132,7 @@
       "id": "2421",
       "name": "八角球",
       "pdfPage": 19,
-      "asset": "assets/guide-clear-2421.jpeg",
+      "asset": "assets/guide-video-2421.jpg",
       "width": 944,
       "height": 1088
     },
@@ -140,7 +140,7 @@
       "id": "2403",
       "name": "梅花锁",
       "pdfPage": 20,
-      "asset": "assets/guide-clear-2403.jpeg",
+      "asset": "assets/guide-video-2403.jpg",
       "width": 928,
       "height": 1088
     },
@@ -148,7 +148,7 @@
       "id": "2399",
       "name": "中字锁",
       "pdfPage": 21,
-      "asset": "assets/guide-clear-2399.jpeg",
+      "asset": "assets/guide-video-2399.jpg",
       "width": 944,
       "height": 1088
     },
@@ -156,7 +156,7 @@
       "id": "2417",
       "name": "笼中取宝",
       "pdfPage": 22,
-      "asset": "assets/guide-clear-2417.jpeg",
+      "asset": "assets/guide-video-2417.jpg",
       "width": 944,
       "height": 1088
     },
@@ -164,7 +164,7 @@
       "id": "2416",
       "name": "十五通",
       "pdfPage": 23,
-      "asset": "assets/guide-clear-2416.jpeg",
+      "asset": "assets/guide-video-2416.jpg",
       "width": 944,
       "height": 1104
     },
@@ -172,9 +172,12 @@
       "id": "2420",
       "name": "二十四锁",
       "pdfPage": 24,
-      "asset": "assets/guide-clear-2420.jpeg",
+      "asset": "assets/guide-video-2420.jpg",
       "width": 944,
       "height": 1104
     }
-  ]
+  ],
+  "videoQrUpdated": "2026-12-12",
+  "videoQrDocument": "assets/Luban-Locks-English-Video-QR.pdf",
+  "note": "QR codes replaced with logo-centered codes pointing to each lock’s English video. Three custom illustrated guides retained; every chapter has a separate English video QR."
 }
