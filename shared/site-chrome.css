@@ -1,0 +1,19 @@
+.mpl-site-header,.mpl-site-footer,.mpl-breadcrumbs{box-sizing:border-box;font-family:system-ui,sans-serif;font-size:15px;line-height:1.5;color:#294335;text-align:left;letter-spacing:normal;width:100%;clear:both}
+.mpl-site-header *,.mpl-site-footer *,.mpl-breadcrumbs *{box-sizing:border-box}
+.mpl-site-header{position:relative;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px clamp(18px,4vw,64px);margin:0;background:#fffdf5;border-bottom:1px solid #dce4d5;flex-shrink:0}
+.mpl-brand{display:inline-flex;align-items:center;gap:12px;color:#234b43!important;text-decoration:none!important;font:750 23px/1.2 system-ui,sans-serif;white-space:nowrap}
+.mpl-brand img{display:block;flex:none;width:64px;height:64px;object-fit:cover;border-radius:15px;margin:0;max-width:none}
+.mpl-site-header nav,.mpl-site-footer nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px;margin:0;padding:0}
+.mpl-site-header nav a,.mpl-site-footer nav a,.mpl-breadcrumbs a{color:#356458;text-decoration:none;font:600 14px/1.6 system-ui,sans-serif;padding:5px 0;background:none;border:0;border-radius:0;box-shadow:none}
+.mpl-site-header a:hover,.mpl-site-footer a:hover,.mpl-breadcrumbs a:hover{text-decoration:underline}
+.mpl-breadcrumbs{padding:12px clamp(18px,4vw,64px);margin:0;background:#f4f7ef;border-bottom:1px solid #e1e7da;flex-shrink:0}
+.mpl-breadcrumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;list-style:none;margin:0;padding:0}
+.mpl-breadcrumbs li{display:flex;align-items:center;gap:10px;margin:0;padding:0;font-size:13px;min-width:0}
+.mpl-breadcrumbs li+li:before{content:"›";color:#82917b}.mpl-breadcrumbs [aria-current]{color:#5e6e60;overflow-wrap:anywhere}
+.mpl-site-footer{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:28px clamp(18px,4vw,64px);margin:40px 0 0;background:#fffdf5;border-top:1px solid #dce4d5;flex-shrink:0}
+.mpl-site-footer .mpl-brand{font-size:19px}.mpl-site-footer .mpl-brand img{width:48px;height:48px;border-radius:12px}.mpl-site-footer p{margin:8px 0 0;color:#667860;font:14px/1.5 system-ui,sans-serif}.mpl-site-footer nav{max-width:620px}
+.mpl-site-header a:focus-visible,.mpl-site-footer a:focus-visible,.mpl-breadcrumbs a:focus-visible{outline:3px solid #b78915;outline-offset:4px}
+/* The lock chapter sidebar starts below the shared branding and local toolbar. */
+.lockbook .book-sidebar{position:sticky;top:70px;float:left;height:calc(100dvh - 70px);bottom:auto;box-sizing:border-box}.lockbook .book-top{clear:both}.lockbook .mpl-site-footer{position:relative;z-index:4}.lockbook.sidebar-closed .book-sidebar{display:none}
+@media(max-width:700px){.mpl-site-header{flex-wrap:wrap;gap:8px;padding:10px 18px}.mpl-brand{font-size:21px}.mpl-brand img{width:52px;height:52px}.mpl-site-header nav{gap:20px}.mpl-site-footer{flex-direction:column;align-items:flex-start}.mpl-site-footer nav{gap:10px 18px}.lockbook .book-sidebar{position:fixed;top:64px;float:none;height:calc(100dvh - 64px);z-index:7}.lockbook .book-top{z-index:8}}
+@media print{.mpl-site-header,.mpl-breadcrumbs,.mpl-site-footer{display:none!important}}

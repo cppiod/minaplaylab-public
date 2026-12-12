@@ -1,8 +1,9 @@
 """Public information pages and search metadata for the static build."""
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 import re
 from xml.etree.ElementTree import Element, SubElement, ElementTree
+from site_chrome import ActivityCatalog, apply, clean_title
 
 ORIGIN = 'https://minaplaylab.com'
 PAGES = {
@@ -19,6 +20,8 @@ def prepare(out):
         (out / (slug+'.html')).write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title><style>{CSS}</style></head><body><header><a href="/">🌻 Mina Play Lab</a></header><main><h1>{title}</h1>{content}</main></body></html>', encoding='utf-8')
     home = (out/'index.html').read_text(encoding='utf-8')
     categories = re.findall(r'<section class="category-section" id="([^"]+)"', home)
+    catalog=ActivityCatalog(); catalog.feed(home)
+    labels={c:unescape(re.search(r'id="'+c+r'-title">([^<]+)',home)[1]) for c in categories}
     for category in categories:
         page = re.sub(r'(<section class="category-section" id="([^"]+)"[^>]*)(>)', lambda m:m[1]+(' hidden' if m[2]!=category else '')+m[3],home)
         page=page.replace('<head>','<head><base href="/">',1)
@@ -26,7 +29,7 @@ def prepare(out):
         page=re.sub(r'<title>.*?</title>',f'<title>{label} · Mina Play Lab</title>',page,count=1)
         page=re.sub(r'<meta name="description"[^>]*>',f'<meta name="description" content="Explore {escape(label,quote=True)} activities and resources at Mina Play Lab.">',page,count=1)
         target=out/'categories'/category/'index.html';target.parent.mkdir(parents=True,exist_ok=True);target.write_text(page,encoding='utf-8')
-    footer='<footer aria-label="Site information">'+''.join(f'<a href="/{slug}.html">{escape(title)}</a> · ' for slug,(title,_) in PAGES.items())+'</footer>'
+    titles={p.relative_to(out).as_posix():clean_title(p.read_text(encoding='utf-8-sig')) for p in out.rglob('*.html')}
     urls=[]
     for path in sorted(out.rglob('*.html')):
         rel=path.relative_to(out).as_posix()
@@ -50,7 +53,7 @@ def prepare(out):
             text=text.replace('</head>',f'<meta name="description" content="{escape(description,quote=True)}"></head>',1)
         text=text.replace('</head>',f'<link rel="canonical" href="{canonical}"></head>',1)
         text=text.replace('Use the contact option linked in the site footer when available for privacy questions or concerns.', 'For privacy questions or concerns, a parent or adult can email <a href="mailto:contact@minaplaylab.com">contact@minaplaylab.com</a>.')
-        text=text.replace('</body>',footer+'</body>',1)
+        text=apply(text,rel,labels,catalog.links,titles)
         path.write_text(text,encoding='utf-8')
         if rel not in ('backups.html','watery-planet-quiz/answer-review.html'):
             urls.append(canonical)
