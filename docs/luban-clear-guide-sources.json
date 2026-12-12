@@ -1,0 +1,180 @@
+{
+  "sourceName": "鲁班锁.pdf",
+  "sourceSha256": "15182c5829844c8fb9249787760745d5fd74d2e66b5b8a3f14c44f65d8929618",
+  "updated": "2026-12-12",
+  "preserved": [
+    "2401",
+    "2407",
+    "2415"
+  ],
+  "entries": [
+    {
+      "id": "2406",
+      "name": "六片拼",
+      "pdfPage": 2,
+      "asset": "assets/guide-clear-2406.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2404",
+      "name": "鲁班球",
+      "pdfPage": 4,
+      "asset": "assets/guide-clear-2404.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2409",
+      "name": "好汉锁",
+      "pdfPage": 5,
+      "asset": "assets/guide-clear-2409.jpeg",
+      "width": 944,
+      "height": 1088
+    },
+    {
+      "id": "2402",
+      "name": "墙角",
+      "pdfPage": 7,
+      "asset": "assets/guide-clear-2402.jpeg",
+      "width": 944,
+      "height": 1088
+    },
+    {
+      "id": "2400",
+      "name": "小九通",
+      "pdfPage": 8,
+      "asset": "assets/guide-clear-2400.jpeg",
+      "width": 944,
+      "height": 1088
+    },
+    {
+      "id": "2419",
+      "name": "方锁",
+      "pdfPage": 9,
+      "asset": "assets/guide-clear-2419.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2410",
+      "name": "准心",
+      "pdfPage": 10,
+      "asset": "assets/guide-clear-2410.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2408",
+      "name": "孔明球",
+      "pdfPage": 11,
+      "asset": "assets/guide-clear-2408.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2411",
+      "name": "圆球",
+      "pdfPage": 12,
+      "asset": "assets/guide-clear-2411.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2398",
+      "name": "足球锁",
+      "pdfPage": 13,
+      "asset": "assets/guide-clear-2398.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2414",
+      "name": "爱心锁",
+      "pdfPage": 14,
+      "asset": "assets/guide-clear-2414.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2418",
+      "name": "酒桶",
+      "pdfPage": 15,
+      "asset": "assets/guide-clear-2418.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2412",
+      "name": "兄弟同心",
+      "pdfPage": 16,
+      "asset": "assets/guide-clear-2412.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2413",
+      "name": "心心相印",
+      "pdfPage": 17,
+      "asset": "assets/guide-clear-2413.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2405",
+      "name": "笼中取球",
+      "pdfPage": 18,
+      "asset": "assets/guide-clear-2405.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2421",
+      "name": "八角球",
+      "pdfPage": 19,
+      "asset": "assets/guide-clear-2421.jpeg",
+      "width": 944,
+      "height": 1088
+    },
+    {
+      "id": "2403",
+      "name": "梅花锁",
+      "pdfPage": 20,
+      "asset": "assets/guide-clear-2403.jpeg",
+      "width": 928,
+      "height": 1088
+    },
+    {
+      "id": "2399",
+      "name": "中字锁",
+      "pdfPage": 21,
+      "asset": "assets/guide-clear-2399.jpeg",
+      "width": 944,
+      "height": 1088
+    },
+    {
+      "id": "2417",
+      "name": "笼中取宝",
+      "pdfPage": 22,
+      "asset": "assets/guide-clear-2417.jpeg",
+      "width": 944,
+      "height": 1088
+    },
+    {
+      "id": "2416",
+      "name": "十五通",
+      "pdfPage": 23,
+      "asset": "assets/guide-clear-2416.jpeg",
+      "width": 944,
+      "height": 1104
+    },
+    {
+      "id": "2420",
+      "name": "二十四锁",
+      "pdfPage": 24,
+      "asset": "assets/guide-clear-2420.jpeg",
+      "width": 944,
+      "height": 1104
+    }
+  ]
+}

@@ -4,8 +4,8 @@
     "https://space.bilibili.com/401367848/lists/3526569?type=season"
   ],
   "count": 24,
-  "published": 4,
-  "remaining": 20,
+  "published": 3,
+  "remaining": 21,
   "next": "2402",
   "entries": [
     {
@@ -29,11 +29,12 @@
     {
       "id": "2409",
       "name": "好汉锁",
-      "status": "published",
+      "status": "queued",
       "reference": "https://www.bilibili.com/video/BV1rjvDeoEGU/",
       "alternate": null,
       "reviewed": true,
-      "englishVideo": "https://www.bilibili.com/video/BV1NtvSehE5Y/"
+      "englishVideo": "https://www.bilibili.com/video/BV1NtvSehE5Y/",
+      "note": "Custom booklet layout replaced by the clearer supplied PDF page on 2026-12-12."
     },
     {
       "id": "2407",
