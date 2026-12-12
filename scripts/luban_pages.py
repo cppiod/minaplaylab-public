@@ -26,7 +26,7 @@ def generate(root):
  intro=(Path(__file__).parent/'templates/luban-intro.html').read_text(encoding='utf-8')
  intro='<p class="chapter-kicker">INTRODUCTION / 介绍</p><p class="order-note">从左侧选择一把锁，每把锁都有独立页面。难度综合参考部件数量、槽型辨认、移动顺序与空间配合；同名版本和个人经验会影响实际难度。<br>Choose a chapter on the left. Difficulty is an editorial learning estimate, not a tested or official rating.</p>'+intro
  intro+='<section class="start-learning"><h2>开始探索 / Start learning</h2><a class="primary" href="/luban-lock/locks/2401/">01 · 三通 / 三根 →</a><p>套装标称 25 款，但现有手册与目录仅确认 24 款。本列表保留这 24 款，待确认后再补齐。</p></section>'
- (root/'index.html').write_text(shell(puzzles,'intro','鲁班锁介绍与难度目录','认识鲁班、榫卯与鲁班锁，按建议难度探索 24 款已确认的锁。',intro),encoding='utf-8')
+ (root/'index.html').write_text(shell(puzzles,'intro','Luban Lock - Mortise and Tenon Joint','认识鲁班、榫卯与鲁班锁，按建议难度探索 24 款已确认的锁。',intro),encoding='utf-8')
  for n,(id,tier,reason) in enumerate(ORDER,1):
   p=puzzles[id];custom=id in GUIDES;guide,pdf=GUIDES.get(id,('',''))
   content=f'<article class="lock-chapter"><p class="chapter-kicker">LOCK {n:02d} / 24 · {LEVEL[tier]}</p><section class="lock-heading"><img class="lock-thumb" src="/luban-lock/{e(p["image"])}" alt="{e(p["cn"])} 完成外形" width="400" height="300"><div><h1>{e(p["cn"])}</h1><p class="lock-en">{e(p["en"])}</p><p>{e(p["description"])}</p><p class="difficulty-reason">建议难度：{LEVEL[tier]}<br>{reason}</p><a class="primary" href="{e(p["video"])}" target="_blank" rel="noopener noreferrer">▶ 英文视频教程 / Watch English video ↗</a><p class="source-note">{p["pieces"]} 个部件（按手册记录，可能含内部小球） · 颜色不代表部件编号</p></div></section>'
